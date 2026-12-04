@@ -1,0 +1,23 @@
+{
+  "scene": "shape-normal",
+  "steps": [
+    [
+      "shape survey",
+      {
+        "s": 0,
+        "H": 16,
+        "L": 58
+      },
+      "OK"
+    ],
+    [
+      "shape survey",
+      {
+        "s": 0,
+        "H": 16,
+        "L": 60
+      },
+      "SLACK_LIMIT"
+    ]
+  ]
+}

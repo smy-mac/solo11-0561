@@ -1,0 +1,29 @@
+{
+  "scene": "bed-normal",
+  "steps": [
+    [
+      "bed cut",
+      {
+        "i": 2,
+        "d": 4
+      },
+      "OK"
+    ],
+    [
+      "bed fill",
+      {
+        "i": 2,
+        "b": 2
+      },
+      "OK"
+    ],
+    [
+      "bed scour",
+      {
+        "i": 2,
+        "r": 2
+      },
+      "OK"
+    ]
+  ]
+}

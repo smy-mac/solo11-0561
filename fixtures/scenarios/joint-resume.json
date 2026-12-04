@@ -1,0 +1,45 @@
+{
+  "scene": "joint-resume",
+  "steps": [
+    [
+      "deck advance",
+      {
+        "s": 0,
+        "H": 16,
+        "q": 0
+      },
+      "TENSION_LIMIT"
+    ],
+    [
+      "deck resume",
+      {
+        "generation": 0
+      },
+      "STALE_GENERATION"
+    ],
+    [
+      "deck resume",
+      {
+        "generation": 1
+      },
+      "OK"
+    ],
+    [
+      "deck advance",
+      {
+        "s": 0,
+        "H": 16,
+        "q": 12
+      },
+      "OK"
+    ],
+    [
+      "bed cut",
+      {
+        "i": 2,
+        "d": 4
+      },
+      "OK"
+    ]
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "scene": "joint-soil",
+  "steps": [
+    [
+      "deck advance",
+      {
+        "s": 0,
+        "H": 16,
+        "q": 12
+      },
+      "OK"
+    ],
+    [
+      "bed cut",
+      {
+        "i": 2,
+        "d": 5
+      },
+      "TRACTION_LIMIT"
+    ],
+    [
+      "bed cut",
+      {
+        "i": 2,
+        "d": 4
+      },
+      "OK"
+    ],
+    [
+      "bed fill",
+      {
+        "i": 2,
+        "b": 2
+      },
+      "OK"
+    ],
+    [
+      "bed scour",
+      {
+        "i": 2,
+        "r": 2
+      },
+      "OK"
+    ],
+    [
+      "bed fill",
+      {
+        "i": 2,
+        "b": 2
+      },
+      "OK"
+    ]
+  ]
+}

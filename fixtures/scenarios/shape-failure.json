@@ -1,0 +1,14 @@
+{
+  "scene": "shape-failure",
+  "steps": [
+    [
+      "shape survey",
+      {
+        "s": 0,
+        "H": 16,
+        "L": 58
+      },
+      "BEND_LIMIT"
+    ]
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scene": "joint-protected",
+  "steps": [
+    [
+      "deck advance",
+      {
+        "s": 0,
+        "H": 16,
+        "q": 12
+      },
+      "OK"
+    ],
+    [
+      "bed cut",
+      {
+        "i": 2,
+        "d": 4
+      },
+      "OK"
+    ],
+    [
+      "deck hold",
+      {},
+      "OK"
+    ],
+    [
+      "deck recover",
+      {
+        "s": 1,
+        "H": 16,
+        "q": 12,
+        "generation": 1
+      },
+      "PROTECTED_CELL"
+    ]
+  ]
+}

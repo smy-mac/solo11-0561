@@ -1,0 +1,13 @@
+{
+  "scene": "bed-failure",
+  "steps": [
+    [
+      "bed cut",
+      {
+        "i": 2,
+        "d": 4
+      },
+      "UNSUPPORTED_SPAN"
+    ]
+  ]
+}

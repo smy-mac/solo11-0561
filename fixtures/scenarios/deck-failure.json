@@ -1,0 +1,21 @@
+{
+  "scene": "deck-failure",
+  "steps": [
+    [
+      "deck advance",
+      {
+        "s": 0,
+        "H": 16,
+        "q": 0
+      },
+      "TENSION_LIMIT"
+    ],
+    [
+      "deck resume",
+      {
+        "generation": 1
+      },
+      "OK"
+    ]
+  ]
+}
